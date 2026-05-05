@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Compound Interest Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Compound Interest Calculator</h2>
+
+      <input type="number" id="principal" placeholder="Principal Amount (P)" />
+      <input type="number" id="rate" placeholder="Rate of Interest (%)" />
+      <input type="number" id="times" placeholder="Compounded per Year (n)" />
+      <input type="number" id="time" placeholder="Time (Years)" />
+
+      <button class="calculate-btn" onclick="calculateCI()">Calculate</button>
+      <button class="clear-btn" onclick="clearFields()">Clear</button>
+
+      <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
